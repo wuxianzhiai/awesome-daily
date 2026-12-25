@@ -44,3 +44,4 @@
 ## Contributing
 
 Contributions welcome! Read the [contributing guidelines](CONTRIBUTING.md).
+- [3Pick2](https://3pick2.com) - Free daily dilemma game with no login: pick 2 of 3 tempting options, drop 1, uncover a hidden twist, and share a link for friends to guess your choice.
